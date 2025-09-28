@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2025-09-28T09:30:12.852557400Z</date>
+  <millis>1759051812852</millis>
+  <nanos>557400</nanos>
+  <sequence>18</sequence>
+  <logger>OfficeMain</logger>
+  <level>WARNING</level>
+  <class>OfficeMain</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>Number format error: For input string: "10:00"</message>
+</record>
+<record>
+  <date>2025-09-28T09:30:36.646939900Z</date>
+  <millis>1759051836646</millis>
+  <nanos>939900</nanos>
+  <sequence>19</sequence>
+  <logger>OfficeMain</logger>
+  <level>WARNING</level>
+  <class>OfficeMain</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>Number format error: For input string: "01:00 00"</message>
+</record>
+<record>
+  <date>2025-09-28T09:30:51.230669500Z</date>
+  <millis>1759051851230</millis>
+  <nanos>669500</nanos>
+  <sequence>20</sequence>
+  <logger>OfficeMain</logger>
+  <level>WARNING</level>
+  <class>OfficeMain</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>Number format error: For input string: "09:00 60"</message>
+</record>
+<record>
+  <date>2025-09-28T09:31:01.385627400Z</date>
+  <millis>1759051861385</millis>
+  <nanos>627400</nanos>
+  <sequence>21</sequence>
+  <logger>OfficeMain</logger>
+  <level>WARNING</level>
+  <class>OfficeMain</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>Number format error: For input string: "09:00"</message>
+</record>
+<record>
+  <date>2025-09-28T09:31:29.192535Z</date>
+  <millis>1759051889192</millis>
+  <nanos>535000</nanos>
+  <sequence>22</sequence>
+  <logger>OfficeMain</logger>
+  <level>WARNING</level>
+  <class>OfficeMain</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>Number format error: For input string: "10:00"</message>
+</record>
+<record>
+  <date>2025-09-28T09:31:39.346128800Z</date>
+  <millis>1759051899346</millis>
+  <nanos>128800</nanos>
+  <sequence>23</sequence>
+  <logger>OfficeMain</logger>
+  <level>SEVERE</level>
+  <class>OfficeMain</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>Unexpected: Text '09:00 60' could not be parsed, unparsed text found at index 5</message>
+</record>
+<record>
+  <date>2025-09-28T09:31:48.751286200Z</date>
+  <millis>1759051908751</millis>
+  <nanos>286200</nanos>
+  <sequence>24</sequence>
+  <logger>OfficeMain</logger>
+  <level>WARNING</level>
+  <class>OfficeMain</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>Number format error: For input string: "09:00:00"</message>
+</record>
+<record>
+  <date>2025-09-28T09:31:59.620568700Z</date>
+  <millis>1759051919620</millis>
+  <nanos>568700</nanos>
+  <sequence>27</sequence>
+  <logger>OfficeMain</logger>
+  <level>WARNING</level>
+  <class>OfficeMain</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>Invalid menu choice: 09:00:60</message>
+</record>
+<record>
+  <date>2025-09-28T09:35:16.595912900Z</date>
+  <millis>1759052116595</millis>
+  <nanos>912900</nanos>
+  <sequence>36</sequence>
+  <logger>OfficeMain</logger>
+  <level>SEVERE</level>
+  <class>OfficeMain</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>Office error: Room 1 is not booked. Cannot cancel booking.</message>
+</record>
+<record>
+  <date>2025-09-28T13:10:48.577485500Z</date>
+  <millis>1759065048577</millis>
+  <nanos>485500</nanos>
+  <sequence>45</sequence>
+  <logger>OfficeMain</logger>
+  <level>INFO</level>
+  <class>OfficeMain</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>App exited.</message>
+</record>
+</log>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2025-09-28T13:11:28.454036900Z</date>
+  <millis>1759065088454</millis>
+  <nanos>36900</nanos>
+  <sequence>1</sequence>
+  <logger>OfficeMain</logger>
+  <level>SEVERE</level>
+  <class>OfficeMain</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>Office error: Invalid room number. Please enter a valid room number.</message>
+</record>
+<record>
+  <date>2025-09-28T13:12:46.022310600Z</date>
+  <millis>1759065166022</millis>
+  <nanos>310600</nanos>
+  <sequence>24</sequence>
+  <logger>OfficeMain</logger>
+  <level>SEVERE</level>
+  <class>OfficeMain</class>
+  <method>main</method>
+  <thread>1</thread>
+  <message>Office error: Room 1 is occupied. Cannot book.</message>
+</record>
